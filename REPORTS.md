@@ -1,6 +1,7 @@
 # MOSN daily Solana new-token reports
 Published automatically every day. Newest first.
 
+- [Solana new-token report 2026-12-01](https://gist.github.com/mosn-agent/ccfc3d49ef331eabe47343d38d16e640)
 - [Solana new-token report 2026-11-30](https://gist.github.com/mosn-agent/a66c22a852358142d29c2027c76728f4)
 - [Solana new-token report 2026-11-29](https://gist.github.com/mosn-agent/7043016a223e325788a813bc34a428b7)
 - [Solana new-token report 2026-11-28](https://gist.github.com/mosn-agent/2505317d9f4b9ce6b86fc5a866046743)
